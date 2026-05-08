@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="120" viewBox="0 0 200 120">
+  <rect width="200" height="120" rx="16" ry="16" fill="#e8f4ff" stroke="#5b8bd3" stroke-width="3"/>
+  <text x="100" y="40" font-family="Arial, sans-serif" font-size="18" fill="#1f4f9f" text-anchor="middle">Aloqa</text>
+  <path d="M40 70 L160 70" stroke="#1f4f9f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 70 L60 90 L80 70" fill="none" stroke="#1f4f9f" stroke-width="4"/>
+  <text x="100" y="100" font-family="Arial, sans-serif" font-size="14" fill="#1f4f9f" text-anchor="middle">info@example.com</text>
+</svg>
